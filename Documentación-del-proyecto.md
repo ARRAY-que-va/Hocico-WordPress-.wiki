@@ -3,7 +3,7 @@ La documentación fundamental para el desarrollo y administración del proyecto 
 
 # 1. Estructura del Sitio Web
 
-## 1. Composición del sitio web
+
 La estructura del sitio web está concebida para ser intuitiva y brindar una experiencia de usuario sin interrupciones, estableciendo conexiones eficaces entre los usuarios y las mascotas o los establecimientos.
 
 ### Página de Inicio (/):
