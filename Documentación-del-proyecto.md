@@ -101,3 +101,29 @@ Formulario de contacto.
 Información de soporte.
 
 ## plan de menú
+
+El menú de navegación principal estará ubicado en la cabecera del sitio y será coherente en todas las páginas para facilitar el acceso a las secciones clave.
+
+Menú Principal (Cabecera):
+
+Inicio: Navega a la página principal.
+
+Mascotas: Acceso directo al buscador de mascotas.
+
+Establecimientos: Acceso directo al buscador de establecimientos.
+
+Productos: Podría ser un enlace genérico a un buscador de productos global o un submenú que agrupe "Tiendas por Establecimiento".
+
+Iniciar Sesión / Registrarse (visible si el usuario no ha iniciado sesión).
+
+Mi Perfil (visible si el usuario ha iniciado sesión).
+
+Carrito (ícono o enlace visible en todo momento).
+
+Menú Secundario (Footer):
+
+Enlaces a "Sobre Nosotros", "Contacto", "Términos y Condiciones", "Política de Privacidad".
+
+Menú Contextual (Dentro de Perfil de Establecimiento):
+
+Pestañas o enlaces internos para navegar entre "Mascotas Disponibles" y "Tienda de Productos" del establecimiento específico.
