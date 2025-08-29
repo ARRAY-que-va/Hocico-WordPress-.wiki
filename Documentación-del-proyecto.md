@@ -100,7 +100,7 @@ Formulario de contacto.
 
 Información de soporte.
 
-### plan de menú
+# plan de menú
 
 El menú de navegación principal estará ubicado en la cabecera del sitio y será coherente en todas las páginas para facilitar el acceso a las secciones clave.
 
