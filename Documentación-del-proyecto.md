@@ -100,7 +100,7 @@ Formulario de contacto.
 
 Información de soporte.
 
-# 2.Plan de menú
+# 2. Plan de menú
 
 El menú de navegación principal estará ubicado en la cabecera del sitio y será coherente en todas las páginas para facilitar el acceso a las secciones clave.
 
@@ -127,3 +127,7 @@ Enlaces a "Sobre Nosotros", "Contacto", "Términos y Condiciones", "Política de
 ## Menú Contextual (Dentro de Perfil de Establecimiento):
 
 Pestañas o enlaces internos para navegar entre "Mascotas Disponibles" y "Tienda de Productos" del establecimiento específico.
+
+# 3 Responsabilidades de cada Miembro del Equipo
+
+De momento estaremos realizando una división de tareas indistintivamente, durante el transcurso del proyecto haremos una detección de fortalezas y debilidades para declarar los roles de cada integrante.
